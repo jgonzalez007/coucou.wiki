@@ -1,4 +1,6 @@
 Welcome to the coucou wiki!
+
+Everything was already committed and pushed. claude-cli-provider is at 313ba94 on GitHub, and there's nothing uncommitted. Paste the text below into Claude on the Windows machine.
 # Finish the Claude Code provider in Coucou (branch claude-cli-provider)
 
 The code is written and unit-tested. Your job: run it on Windows, fix what running it
